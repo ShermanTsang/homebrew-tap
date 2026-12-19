@@ -3,6 +3,7 @@
 Install AirSpace:
 
 ```sh
+brew trust shermantsang/tap
 brew install --cask shermantsang/tap/airspace
 ```
 
